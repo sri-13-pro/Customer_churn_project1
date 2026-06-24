@@ -10,58 +10,58 @@ This project analyzes customer churn behavior using Machine Learning techniques.
 - Total Records: 7043 Customers
 - Features include customer demographics, account information, services subscribed, tenure, and billing details.
 
-#Project Workflow
+Project Workflow
 
-1. ##Data Cleaning
+1. Data Cleaning
 
 - Handled missing values in Total Charges
 - Converted data types where necessary
 - Removed irrelevant columns
 
-2. ##Data Preprocessing
+2. Data Preprocessing
 
 - Encoded categorical variables using One-Hot Encoding
 - Created a machine-learning-ready dataset
 
-3. ##Machine Learning Implementation
+3. Machine Learning Implementation
 
 - Train-Test Split (80:20)
 - Random Forest Classifier
 
-4. ##Class Imbalance Handling
+4. Class Imbalance Handling
 
 - Used balanced class weights to improve minority class prediction
 
-5. ##Hyperparameter Tuning
+5. Hyperparameter Tuning
 
 - Tested multiple combinations of:
   - Number of Trees
   - Maximum Tree Depth
 
-6. ##Feature Importance Analysis
+6. Feature Importance Analysis
 
 - Identified the most influential features affecting customer churn
 
-7. ##Model Evaluation
+7. Model Evaluation
 
 - Accuracy Score
 - Confusion Matrix
 - Classification Report
 - ROC-AUC Score
 
-8. ##Customer Segmentation
+8. Customer Segmentation
 
 - Generated churn probabilities
 - Standardized customer features
 - Applied K-Means Clustering
 
-9. ##Customer Segments
+9. Customer Segments
 
 - Budget Loyal Customers
 - High Risk New Customers
 - Loyal Premium Customers
 
-##Technologies Used
+Technologies Used
 
 - Python
 - Pandas
@@ -70,11 +70,11 @@ This project analyzes customer churn behavior using Machine Learning techniques.
 - Seaborn
 - Scikit-Learn
 
-##Results
+Results
 
 The Random Forest model successfully identified customers at risk of churn. K-Means clustering further segmented customers into meaningful groups, helping businesses design personalized retention strategies.
 
-##Future Improvements
+Future Improvements
 
 - XGBoost Implementation
 - Advanced Hyperparameter Optimization
